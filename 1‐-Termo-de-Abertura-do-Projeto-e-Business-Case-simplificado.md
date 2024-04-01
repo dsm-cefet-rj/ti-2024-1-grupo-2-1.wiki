@@ -1,4 +1,3 @@
-# 1.  Termo de Abertura do Projeto e Business Case Simplificado
 
 ## ESCOPO MACRO DO PROJETO
 
@@ -16,14 +15,14 @@ O escopo macro do projeto "Sistema de Adoção de Animais" engloba o desenvolvim
 ## Business Case Simplificado
 
 ### Valor Presente Líquido
-imagem
+![VPL](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/2c81b76f-9193-45ab-8522-1d3fde14424d)
+
 
 ### Período de Retorno
 Como um possível objetivo do projeto, a redução de 50% dos custos do Centro de Adoção de Animais contaria com um prazo de aproximadamente 22 meses.
 
 ### Índice Benefício-Custo
-imagem
-
+![beneficiocusto](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/4bd97090-d2ab-4595-9ad0-ca6b765de9f7)
 
 ### Benefícios
 
@@ -41,7 +40,8 @@ A criação de um sistema eficiente para promover animais disponíveis para ado�
 * Possíveis preocupações com privacidade das informações dos adotantes.
 
 ## CRONOGRAMA DE MARCOS
-cronograma
+![cronogramamarcos](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/c0cbd3ee-1dc0-49e7-aa58-04c56303dda6)
+
 
 ## CRITÉRIO DE ENCERRAMENTO e Requerimentos para Aprovação
 ##### Aprovação
