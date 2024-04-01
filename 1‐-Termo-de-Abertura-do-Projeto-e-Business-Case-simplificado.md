@@ -16,6 +16,7 @@ O escopo macro do projeto "Sistema de Adoção de Animais" engloba o desenvolvim
 
 ### Valor Presente Líquido
 ![VPL](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/2c81b76f-9193-45ab-8522-1d3fde14424d)
+
 Com a taxa Selic a 13,75% no momento do VPL feito, no melhor dos cenários para o projeto de adoção de animais, a despesa mensal seria diminuída de 82.500 reais por mês no início do projeto, para um pouco menos de 18 mil reais mensais de custos médios para os animais.
 Taxa selic: 13,75%
 Taxa de conversão de clique: A cada 600 reais, distribuídos com google ads e instagram, no pior cenário, 200 usuários recebem o anúncio no mês e resulta em uma conversão de 5% de cliques. Dos 10 usuários, 10% adotam um animal. Além disso, 5% dos usuários antigos são incluídos cliques recicláveis.
