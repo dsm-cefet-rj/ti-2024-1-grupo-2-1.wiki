@@ -1,5 +1,5 @@
 
-## ESCOPO MACRO DO PROJETO
+## Escopo Macro do Projeto
 
 O escopo macro do projeto "Sistema de Adoção de Animais" engloba o desenvolvimento de uma plataforma online para facilitar e agilizar o processo de adoção de animais no Estado do Rio de Janeiro. Basicamente a plataforma funcionará como uma vitrine online com fotos, nome e descrição de cada um dos animais disponíveis para adoção em posse da prefeitura. Assim, a maior parte do processo de adoção acontece online e o contato entre o adotante e o animal adotado é selado a partir de uma assinatura em um termo de adoção. Este escopo visa suprir a demanda de forma inovadora com o objetivo de reduzir os custos do centro de adoção e aumentar o valor emocional para cada Pet resgatado.
 
@@ -39,11 +39,11 @@ A criação de um sistema eficiente para promover animais disponíveis para ado�
 * Resistência ou falta de adesão por parte dos funcionários da prefeitura ou da comunidade.
 * Possíveis preocupações com privacidade das informações dos adotantes.
 
-## CRONOGRAMA DE MARCOS
+## Cronograma de Marcos
 ![cronogramamarcos](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/c0cbd3ee-1dc0-49e7-aa58-04c56303dda6)
 
 
-## CRITÉRIO DE ENCERRAMENTO e Requerimentos para Aprovação
+## Critério de encerramento e Requerimentos para Aprovação
 ##### Aprovação
 * O Frontend deve ser concluído até 14/04/2024.
 * A plataforma deve ser concluída até 16/6/2024.
@@ -54,11 +54,11 @@ A criação de um sistema eficiente para promover animais disponíveis para ado�
 * Equipe de desenvolvedores insuficiente por desistência.
 * Projeto não mais útil.
 
-## RISCOS GERAIS DO PROJETO
+## Riscos gerais do projeto
 
 Embora os benefícios potenciais sejam significativos, a implementação de um sistema de promoção de animais disponíveis para adoção também carrega alguns riscos. Em primeiro lugar, existem os custos iniciais elevados associados ao desenvolvimento e manutenção do sistema, que incluem a contratação de desenvolvedores de software e especialistas em marketing. Além disso, podem surgir desafios técnicos na criação e operação do sistema, como problemas de compatibilidade entre diferentes plataformas e dificuldades na integração com os sistemas já existentes da prefeitura. Outro risco é a resistência ou falta de adesão por parte dos funcionários da prefeitura ou da comunidade, que podem não perceber o valor do sistema ou podem preferir métodos tradicionais de divulgação. Por último, existem preocupações com a privacidade das informações dos adotantes, especialmente se o sistema envolve a coleta e armazenamento de dados pessoais sensíveis. Esses riscos precisam ser cuidadosamente avaliados e gerenciados pela prefeitura durante a implementação do sistema.
 
-## RECURSOS DISPONÍVEIS
+## Recursos disponíveis
 * Recursos humanos: equipe de desenvolvedores de software, equipe de designers e gerentes de projeto.
 * Recursos financeiros: orçamento para desenvolvimento, design, marketing , operações.
 * Recursos tecnológicos: hardware, infraestrutura de servidor para hospedar a plataforma online e software de desenvolvimento.
