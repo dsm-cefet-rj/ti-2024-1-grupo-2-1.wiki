@@ -15,7 +15,9 @@ O escopo macro do projeto "Sistema de Adoção de Animais" engloba o desenvolvim
 ## Business Case Simplificado
 
 ### Valor Presente Líquido
-[VPL.xlsx](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/files/14894746/VPL.xlsx)
+![Screenshot_28](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/fe297d73-4d67-4c8f-b888-b08702db5553)
+
+https://docs.google.com/spreadsheets/d/1146pgKG2rBn6LP8rhbx-cIeqKVj0p_y7HndLbn-FWbc/edit?usp=sharing
 
 
 Com a taxa Selic a 13,75% no momento do VPL feito, no melhor dos cenários para o projeto de adoção de animais, a despesa mensal seria diminuída de 82.500 reais por mês no início do projeto, para um pouco menos de 18 mil reais mensais de custos médios para os animais.
@@ -31,6 +33,7 @@ Como um possível objetivo do projeto, a redução de 50% dos custos do Centro d
 ### Índice Benefício-Custo
 ![Screenshot_28](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/3a513509-0706-4d57-b424-c1ceb52ad18b)
 
+https://docs.google.com/spreadsheets/d/1146pgKG2rBn6LP8rhbx-cIeqKVj0p_y7HndLbn-FWbc/edit?usp=sharing
 
 ### Benefícios
 
