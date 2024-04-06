@@ -15,18 +15,22 @@ O escopo macro do projeto "Sistema de Adoção de Animais" engloba o desenvolvim
 ## Business Case Simplificado
 
 ### Valor Presente Líquido
-![VPL](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/2c81b76f-9193-45ab-8522-1d3fde14424d)
+[VPL.xlsx](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/files/14894746/VPL.xlsx)
+
 
 Com a taxa Selic a 13,75% no momento do VPL feito, no melhor dos cenários para o projeto de adoção de animais, a despesa mensal seria diminuída de 82.500 reais por mês no início do projeto, para um pouco menos de 18 mil reais mensais de custos médios para os animais.
 Taxa selic: 13,75%
-Taxa de conversão de clique: A cada 600 reais, distribuídos com google ads e instagram, no pior cenário, 200 usuários recebem o anúncio no mês e resulta em uma conversão de 5% de cliques. Dos 10 usuários, 10% adotam um animal. Além disso, 5% dos usuários antigos são incluídos cliques recicláveis.
+- O fluxo de pessoas foi feito com base em 5% recliques de pessoas do mês anterior + 200 pessoas vendo o site por propaganda orgânica da prefeitura.
+- 3% das pessoas que clicam no site adotam. Cerca de 10 novos animais chegam todos os meses.
+- Média de 300 animais no mês estaticamente sem sistema (taxa de vazão em 0).
 
 
 ### Período de Retorno
 Como um possível objetivo do projeto, a redução de 50% dos custos do Centro de Adoção de Animais contaria com um prazo de aproximadamente 22 meses.
 
 ### Índice Benefício-Custo
-![beneficiocusto](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/4bd97090-d2ab-4595-9ad0-ca6b765de9f7)
+![Screenshot_28](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/3a513509-0706-4d57-b424-c1ceb52ad18b)
+
 
 ### Benefícios
 
