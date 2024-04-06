@@ -1,4 +1,15 @@
 # Planilha de riscos com probabilidade e impacto
 # Análise e Planos de mitigação para os principais riscos do projeto
 # Plano de comunicação do projeto
-## Meios utilizados
+A comunicação principal será realizada através do Microsoft Teams, com o servidor organizado da seguinte maneira:
+
+* No canal geral, ocorrerá a troca de informações sobre frontend, backend, gestão e textos exploratórios do projeto.
+* Os desenvolvedores podem contatar os gerentes para informar ocorrências/problemas urgentes.
+* Todas as trocas de informações devem ocorrer pelo servidor para garantir que todos estejam cientes; o uso do Whatsapp será reservado apenas para casos menos relevantes e com menor urgência.
+* O Microsoft Teams permite atribuir tags aos membros do canal, possibilitando a identificação rápida das responsabilidades de cada membro.
+* Durante as reuniões, todos os participantes receberão suas tarefas e deverão informar se houver algum impedimento na realização das mesmas.
+
+Regras para otimização do tempo das reuniões:
+
+* O canal será exclusivamente utilizado para assuntos de gestão e resolução de problemas relacionados ao projeto.
+* Todos os participantes devem manter-se cientes das informações compartilhadas no canal do Microsoft Teams.
