@@ -2,7 +2,12 @@
 ## Estrutura Analítica de Riscos (EAR)
 ![tabela EAR](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/a3dcb009-29dd-488d-bc79-7eeaaa7a8fb6)
 
-# Análise quantitativa dos riscos
+## Definição de probabilidade e impacto
+![probabilidade e impacto](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/667ad87f-e1c6-48bc-9500-4e1dad1fd31f)
+
+
+## Análise quantitativa dos riscos
+
 # Análise e Planos de mitigação para os principais riscos do projeto
 # Plano de comunicação do projeto
 A comunicação principal será realizada através do Microsoft Teams, com o servidor organizado da seguinte maneira:
