@@ -14,4 +14,5 @@ Regras para otimização do tempo das reuniões:
 * O canal será exclusivamente utilizado para assuntos de gestão e resolução de problemas relacionados ao projeto.
 * Todos os participantes devem manter-se cientes das informações compartilhadas no canal do Microsoft Teams.
 
-[Comunicação gestão.xlsx](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/files/14898193/Comunicacao.gestao.xlsx)
+
+![Plano de Comunicação](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/124115517/145c3dcf-6002-44d0-8795-e6b6a6195613)
