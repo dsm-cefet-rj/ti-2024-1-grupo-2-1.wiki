@@ -5,10 +5,15 @@
 ## Definição de probabilidade e impacto
 ![probabilidade e impacto](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/667ad87f-e1c6-48bc-9500-4e1dad1fd31f)
 
+## Análise qualitativa dos riscos e plano de ação
+![analise qualitativa](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/af791dc0-8ad3-43d0-8568-602c416b8ca8)
+
+
+
 
 ## Análise quantitativa dos riscos
 
-# Análise e Planos de mitigação para os principais riscos do projeto
+## Análise e Planos de mitigação para os principais riscos do projeto
 # Plano de comunicação do projeto
 A comunicação principal será realizada através do Microsoft Teams, com o servidor organizado da seguinte maneira:
 
