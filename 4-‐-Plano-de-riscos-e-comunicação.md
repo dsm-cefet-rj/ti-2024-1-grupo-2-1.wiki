@@ -8,9 +8,9 @@
 ## Análise qualitativa dos riscos e plano de ação
 ![analise qualitativa](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/af791dc0-8ad3-43d0-8568-602c416b8ca8)
 
-## Análise quantitativa dos riscos *
+## Análise quantitativa dos riscos 
 ![Screenshot_20240408_195955_Word](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/e876c08a-380b-4666-9efc-35c5396a5e8b)
-Reserva de contingência de riscos= 15% dos custos -> 1.444,8
+Reserva de contingência de riscos = 15% dos custos -> 1.444,8
 
 # Plano de comunicação do projeto
 A comunicação principal será realizada através do Microsoft Teams, com o servidor organizado da seguinte maneira:
