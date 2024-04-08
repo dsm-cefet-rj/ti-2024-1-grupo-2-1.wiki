@@ -1,14 +1,7 @@
 # Custos
-## Investimento inicial, reserva de riscos e contingência
-(20 semanas de duração - Custo = R$ 29.120 )
-* Hospedagem do site: R$ 140/mês
-* Equipe de desenvolvimento : 16 reais/hora * 2 horas/dia * 5 dias * 20
-semanas * 4 desenvolvedores = R$ 12.800
-* Equipe de gerência: 16 reais/hora * 2 horas/dia * 5 dias * 20 semanas * 3
-gerentes = R$ 9.600
-* Reserva de risco: 30%, ou seja, R$ 6.720
+
 ## Orçamento do projeto
-outra tabela
+https://docs.google.com/spreadsheets/d/1jqOsksJ0GRfRWQ6xXQjcHLed5DUHtr5kdZ2FZ_m03ZM/edit?usp=sharing
 
 # Qualidade
 ## Objetivo 
