@@ -10,7 +10,7 @@
 
 ## Análise quantitativa dos riscos *
 ![Screenshot_20240408_195955_Word](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/e876c08a-380b-4666-9efc-35c5396a5e8b)
-
+Reserva de contingência de riscos= 15% dos custos -> 1.444,8
 
 # Plano de comunicação do projeto
 A comunicação principal será realizada através do Microsoft Teams, com o servidor organizado da seguinte maneira:
