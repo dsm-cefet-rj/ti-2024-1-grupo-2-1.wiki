@@ -8,7 +8,7 @@
 ## Análise qualitativa dos riscos e plano de ação
 ![analise qualitativa](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/af791dc0-8ad3-43d0-8568-602c416b8ca8)
 
-## Análise quantitativa dos riscos
+## Análise quantitativa dos riscos *
 ![analise quantitativa](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/b751f28f-60cc-43b5-bccd-7d47ad6bf3ed)
 
 # Plano de comunicação do projeto
