@@ -1,5 +1,6 @@
 ## Estrutura Analítica do Projeto (EAP OU WBS)
-![Frame 1 SAA Front-end Prototipagem Gerenciamento Back-end Teste Conclusão Integração front-end e back-end Business case Teste da plataforma de adoção Criação de seriços e operações no Mongo DB Mod](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/0bb1315c-79c0-4101-860b-3891ce726ea5)
+![EAP gpti](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/a9cb9211-1a8a-4193-9160-13d563bb2610)
+
 
 ## Cronograma
 ![Screenshot_18](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/28139dc4-9d77-4877-b4b2-8a3a601524b4)
