@@ -9,7 +9,8 @@
 ![analise qualitativa](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/af791dc0-8ad3-43d0-8568-602c416b8ca8)
 
 ## Análise quantitativa dos riscos *
-![analise quantitativa](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/b751f28f-60cc-43b5-bccd-7d47ad6bf3ed)
+![Screenshot_20240408_195955_Word](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/e876c08a-380b-4666-9efc-35c5396a5e8b)
+
 
 # Plano de comunicação do projeto
 A comunicação principal será realizada através do Microsoft Teams, com o servidor organizado da seguinte maneira:
