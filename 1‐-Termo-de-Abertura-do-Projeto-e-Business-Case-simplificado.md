@@ -59,7 +59,7 @@ A criação de um sistema eficiente para promover animais disponíveis para ado�
 ## Critério de encerramento e Requerimentos para Aprovação
 ##### Aprovação
 * O Frontend deve ser concluído até 23/04/2024.
-* A plataforma deve ser concluída até 16/6/2024.
+* A plataforma deve ser concluída até 18/6/2024.
 * A plataforma deve permitir a consulta de animais.
 ##### Encerramento
 * Todas as funcionalidades principais da plataforma constatadas nos requisitos devem estar implementadas e em pleno funcionamento com os testes de desempenho e usabilidade feitos com sucesso.
@@ -69,7 +69,11 @@ A criação de um sistema eficiente para promover animais disponíveis para ado�
 
 ## Riscos gerais do projeto
 
-Embora os benefícios potenciais sejam significativos, a implementação de um sistema de promoção de animais disponíveis para adoção também carrega alguns riscos. Em primeiro lugar, existem os custos iniciais elevados associados ao desenvolvimento e manutenção do sistema, que incluem a contratação de desenvolvedores de software e especialistas em marketing. Além disso, podem surgir desafios técnicos na criação e operação do sistema, como problemas de compatibilidade entre diferentes plataformas e dificuldades na integração com os sistemas já existentes da prefeitura. Outro risco é a resistência ou falta de adesão por parte dos funcionários da prefeitura ou da comunidade, que podem não perceber o valor do sistema ou podem preferir métodos tradicionais de divulgação. Por último, existem preocupações com a privacidade das informações dos adotantes, especialmente se o sistema envolve a coleta e armazenamento de dados pessoais sensíveis. Esses riscos precisam ser cuidadosamente avaliados e gerenciados pela prefeitura durante a implementação do sistema.
+* Embora os benefícios potenciais sejam significativos, a implementação de um sistema de promoção de animais disponíveis para adoção também carrega alguns riscos. Em primeiro lugar, existem os custos iniciais elevados associados ao desenvolvimento e manutenção do sistema, que incluem a contratação de desenvolvedores de software e especialistas em marketing. 
+* Além disso, podem surgir desafios técnicos na criação e operação do sistema, como problemas de compatibilidade entre diferentes plataformas e dificuldades na integração com os sistemas já existentes da prefeitura. 
+* Outro risco é a resistência ou falta de adesão por parte dos funcionários da prefeitura ou da comunidade, que podem não perceber o valor do sistema ou podem preferir métodos tradicionais de divulgação. 
+* Por último, existem preocupações com a privacidade das informações dos adotantes, especialmente se o sistema envolve a coleta e armazenamento de dados pessoais sensíveis. 
+Esses riscos precisam ser cuidadosamente avaliados e gerenciados pela prefeitura durante a implementação do sistema.
 
 ## Recursos disponíveis
 * Recursos humanos: equipe de desenvolvedores de software, equipe de designers e gerentes de projeto.
