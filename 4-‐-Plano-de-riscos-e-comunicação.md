@@ -3,14 +3,17 @@
 ![tabela EAR](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/a3dcb009-29dd-488d-bc79-7eeaaa7a8fb6)
 
 ## Definição de probabilidade e impacto
-![probabilidade e impacto](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/667ad87f-e1c6-48bc-9500-4e1dad1fd31f)
+![Screenshot_59](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/c173267f-0421-4559-81c2-131e30cdbe2a)
+
 
 ## Análise qualitativa dos riscos e plano de ação
-![analise qualitativa](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/af791dc0-8ad3-43d0-8568-602c416b8ca8)
+![Screenshot_60](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/a37a0f39-a700-4f31-aa39-b7f9e622e171)
+
 
 ## Análise quantitativa dos riscos 
-![Screenshot_20240408_195955_Word](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/e876c08a-380b-4666-9efc-35c5396a5e8b)
-Reserva de contingência de riscos = 15% dos custos -> 1.444,8
+![Screenshot_61](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/08cfee09-4467-4104-9cc4-2ff8fd8c1bba)
+
+Reserva de contingência de riscos = 15% dos custos -> R$ 726,60
 
 # Plano de comunicação do projeto
 A comunicação principal será realizada através do Microsoft Teams, com o servidor organizado da seguinte maneira:
