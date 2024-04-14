@@ -1,5 +1,6 @@
 ## Estrutura Analítica do Projeto (EAP OU WBS)
-![EAP gpti](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/3fd94773-c29e-4bf0-93d7-0d585bb44327)
+![EAP gpti (1)](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/49e89c2e-4e61-4fd0-b6a4-e35febab9f5c)
+
 
 
 
