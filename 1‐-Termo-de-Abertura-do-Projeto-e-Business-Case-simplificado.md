@@ -57,7 +57,7 @@ A criação de um sistema eficiente para promover animais disponíveis para ado�
 
 ## Critério de encerramento e Requerimentos para Aprovação
 ##### Aprovação
-* O Frontend deve ser concluído até 14/04/2024.
+* O Frontend deve ser concluído até 23/04/2024.
 * A plataforma deve ser concluída até 16/6/2024.
 * A plataforma deve permitir a consulta de animais.
 ##### Encerramento
