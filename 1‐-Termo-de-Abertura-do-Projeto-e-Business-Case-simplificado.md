@@ -52,7 +52,8 @@ A criação de um sistema eficiente para promover animais disponíveis para ado�
 * Possíveis preocupações com privacidade das informações dos adotantes.
 
 ## Cronograma de Marcos
-![cronogramamarcos](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/c0cbd3ee-1dc0-49e7-aa58-04c56303dda6)
+![cronogramaDeMarcos](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/133174965/6e3b33d6-d0ab-43e7-8225-5bb404bb0b0e)
+
 
 
 ## Critério de encerramento e Requerimentos para Aprovação
