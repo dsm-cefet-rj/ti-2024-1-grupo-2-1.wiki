@@ -15,7 +15,8 @@ O escopo macro do projeto "Sistema de Adoção de Animais" engloba o desenvolvim
 ## Business Case Simplificado
 
 ### Valor Presente Líquido
-![Screenshot_62](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/a6cecaee-5489-42b6-a555-52b5cd1de468)
+![Screenshot_65](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/d3cb0733-61ff-469c-976a-5e986266992c)
+
 
 
 
