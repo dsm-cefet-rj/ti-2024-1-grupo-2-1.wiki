@@ -1,7 +1,10 @@
 # Custos
 
-## Orçamento do projeto
+## Orçamento do projeto (Planilha inteira presente no link abaixo)
 https://docs.google.com/spreadsheets/d/1jqOsksJ0GRfRWQ6xXQjcHLed5DUHtr5kdZ2FZ_m03ZM/edit?usp=sharing
+
+![Screenshot_63](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/3b21fe95-35ff-4478-93bb-1869d9a88b95)
+
 
 # Qualidade
 ## Objetivo 
