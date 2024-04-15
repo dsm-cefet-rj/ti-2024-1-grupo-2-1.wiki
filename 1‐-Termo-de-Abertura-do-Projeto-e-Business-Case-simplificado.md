@@ -33,7 +33,8 @@ Taxa selic: 13,75%
 Como um possível objetivo do projeto, a redução de 50% dos custos do Centro de Adoção de Animais contaria com um prazo de aproximadamente 22 meses.
 
 ### Índice Benefício-Custo
-![Screenshot_28](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/3a513509-0706-4d57-b424-c1ceb52ad18b)
+![Screenshot_64](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/11f397c1-6d1f-4df2-9460-aa2228d585b4)
+
 
 https://docs.google.com/spreadsheets/d/1146pgKG2rBn6LP8rhbx-cIeqKVj0p_y7HndLbn-FWbc/edit?usp=sharing
 
