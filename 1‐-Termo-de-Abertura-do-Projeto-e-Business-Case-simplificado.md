@@ -25,7 +25,7 @@ https://docs.google.com/spreadsheets/d/1146pgKG2rBn6LP8rhbx-cIeqKVj0p_y7HndLbn-F
 Com a taxa Selic a 13,75% no momento do VPL feito, no melhor dos cenários para o projeto de adoção de animais, a despesa mensal seria diminuída de 82.500 reais por mês no início do projeto, para um pouco menos de 18 mil reais mensais de custos médios para os animais.
 Taxa selic: 13,75%
 - O fluxo de pessoas foi feito com base em 5% recliques de pessoas do mês anterior + 200 pessoas vendo o site por propaganda orgânica da prefeitura.
-- 3% das pessoas que clicam no site adotam. Cerca de 10 novos animais chegam todos os meses.
+- 4,5% das pessoas que clicam no site adotam. Cerca de 10 novos animais chegam todos os meses.
 - Média de 300 animais no mês estaticamente sem sistema (taxa de vazão em 0).
 
 
