@@ -13,7 +13,7 @@
 ## Análise quantitativa dos riscos 
 ![Screenshot_61](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/08cfee09-4467-4104-9cc4-2ff8fd8c1bba)
 
-Reserva de contingência de riscos (soma das médias) = 
+Reserva de contingência de riscos (soma das médias) = R$4.844,00
 
 # Plano de comunicação do projeto
 A comunicação principal será realizada através do Microsoft Teams, com o servidor organizado da seguinte maneira:
