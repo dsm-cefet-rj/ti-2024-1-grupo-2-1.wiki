@@ -6,6 +6,8 @@ link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37
 
 Link Planilha Custo: https://docs.google.com/spreadsheets/d/1gja4eNLLKgYn64CpYpxWzsAPpZauUPI9mXwhCtc_PGo/edit?gid=0#gid=0
 
+![Captura de tela 2024-08-12 215339](https://github.com/user-attachments/assets/55099011-7c40-4f21-9b71-504d645b1051)
+
 ## 1.1. Conquistas
 - Rotas de usuário, animal, favoritos e visita finalizadas. 
 - Modelagem do MongoDB finalizada
