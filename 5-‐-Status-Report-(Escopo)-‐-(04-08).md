@@ -11,6 +11,8 @@
 #  2. Status Report Escopo
 Link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37crMWH5woJ8VGjd5TPP5uI/edit?gid=0#gid=0
 
+![Captura de tela 2024-08-12 212442](https://github.com/user-attachments/assets/333f7e48-338b-4521-bd32-ae5ec7fd9fe1)
+
 ## 2.1 Conquistas
 - Tarefas Criação de rotas, modelagem e criação de serviços parcialmente finalizadas
 - Criação de collections em andamento pelos desenvolvedores
