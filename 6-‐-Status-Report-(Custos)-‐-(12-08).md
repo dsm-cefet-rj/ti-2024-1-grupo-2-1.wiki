@@ -1,6 +1,6 @@
 # 1. Status Report (Custos)
 
-link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37crMWH5woJ8VGjd5TPP5uI/edit?gid=0#gid=0
+Link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37crMWH5woJ8VGjd5TPP5uI/edit?gid=0#gid=0
 
 ![Captura de tela 2024-08-12 212132](https://github.com/user-attachments/assets/70c63abc-a85f-45db-a403-b3d8881d8818)
 
