@@ -9,7 +9,7 @@
 |Impacto se a mudança não for efetuada| Existe a possibilidade de uma diminuição na precisão dos relatórios relacionados ao monitoramento e controle do escopo do projeto|
 
 #  2. Status Report Escopo
-link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37crMWH5woJ8VGjd5TPP5uI/edit?gid=0#gid=0
+Link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37crMWH5woJ8VGjd5TPP5uI/edit?gid=0#gid=0
 
 ## 2.1 Conquistas
 - Tarefas Criação de rotas, modelagem e criação de serviços parcialmente finalizadas
