@@ -8,7 +8,7 @@ Link Planilha Custo: https://docs.google.com/spreadsheets/d/1gja4eNLLKgYn64CpYpx
 
 ![Captura de tela 2024-08-12 215339](https://github.com/user-attachments/assets/55099011-7c40-4f21-9b71-504d645b1051)
 
-##FALTA OS INDICES
+## FALTA OS INDICES
 
 ## 1.1. Conquistas
 - Rotas de usuário, animal, favoritos e visita finalizadas. 
