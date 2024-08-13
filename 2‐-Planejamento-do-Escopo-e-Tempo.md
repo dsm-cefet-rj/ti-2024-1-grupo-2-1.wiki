@@ -9,3 +9,6 @@
 ![Screenshot_19](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/f82c4e07-c54c-4d2a-9ff4-86a069330d19)
 ![Screenshot_20](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/f014883c-68ac-47b6-9551-288d2a87fe70)
 ![Screenshot_21](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-2-1/assets/101075940/045796e2-1322-4036-9e25-c491c693899f)
+
+# Cronograma pós mudança 04/08
+![Captura de tela 2024-08-12 212442](https://github.com/user-attachments/assets/cea6f81f-a76d-4f07-aae1-38ae0a814c44)
