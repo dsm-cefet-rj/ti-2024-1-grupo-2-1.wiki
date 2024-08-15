@@ -2,7 +2,7 @@
 
 Link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37crMWH5woJ8VGjd5TPP5uI/edit?gid=0#gid=0
 
-![image](https://github.com/user-attachments/assets/ca8a274a-c87c-47c3-a62b-843c9eda8cf7)
+![image](https://github.com/user-attachments/assets/4d196bb2-e067-4242-a61b-40e6b4a0d3bf)
 
 
 
