@@ -2,7 +2,8 @@
 
 Link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37crMWH5woJ8VGjd5TPP5uI/edit?gid=0#gid=0
 
-![image](https://github.com/user-attachments/assets/75608fac-9b0f-46d4-b349-0d1ae8270128)
+![image](https://github.com/user-attachments/assets/ca8a274a-c87c-47c3-a62b-843c9eda8cf7)
+
 
 
 Link Planilha Custo: https://docs.google.com/spreadsheets/d/1gja4eNLLKgYn64CpYpxWzsAPpZauUPI9mXwhCtc_PGo/edit?gid=0#gid=0
