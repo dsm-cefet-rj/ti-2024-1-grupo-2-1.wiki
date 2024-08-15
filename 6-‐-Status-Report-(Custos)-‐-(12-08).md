@@ -17,7 +17,7 @@ Link Planilha Custo: https://docs.google.com/spreadsheets/d/1gja4eNLLKgYn64CpYpx
 - Modelagem do MongoDB finalizada
 - Controladores de usuário, animal, favoritos e visita finalizados.
 ## 1.2. Problemas
-- Rota de adoção atrasada.
+- Rota de adoção em atraso, pondo em risco a criação das rotas.
 
 ## 1.3. Riscos
 - Os entregáveis atrasados podem, possivelmente, causar atrasos em outras tarefas subsequentes.
