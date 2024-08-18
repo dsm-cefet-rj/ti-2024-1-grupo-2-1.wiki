@@ -4,7 +4,7 @@
 
 ## 1.1. Custos
 
-![Captura de tela 2024-08-18 154827](https://github.com/user-attachments/assets/bc858b86-1133-47ae-9406-f86347af5f7d)
+![Captura de tela 2024-08-18 160846](https://github.com/user-attachments/assets/cfd770fe-daea-452a-b3a5-7c7f37606951)
 
 ## 1.2. Conquistas
 - Tudo que estava em atraso, foi concluído.
