@@ -1,5 +1,7 @@
 # 1. Status report
 
+Link Planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_cefet-rj_br/Ea81Yem0v4tIjmup4tAtyjoBgoZnkzILDWuCTwqUVhoI8A?e=LwB1Yb
+
 ![image](https://github.com/user-attachments/assets/3d4bad84-e1a8-4f8a-8672-95b86f104b93)
 
 ## 1.1. Custos
