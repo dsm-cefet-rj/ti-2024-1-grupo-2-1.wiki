@@ -1,7 +1,6 @@
 # 1. Status report
 
-![image](https://github.com/user-attachments/assets/cbb9950b-061e-4453-8247-e94ac5b22b44)
-
+![image](https://github.com/user-attachments/assets/3d4bad84-e1a8-4f8a-8672-95b86f104b93)
 
 ## 1.1. Custos
 
