@@ -9,10 +9,9 @@
 |Impacto se a mudança não for efetuada| Existe a possibilidade de uma diminuição na precisão dos relatórios relacionados ao monitoramento e controle do escopo do projeto|
 
 #  2. Status Report Escopo
-Link da planilha: https://docs.google.com/spreadsheets/d/1lbVKFp6FC3_n9ULJPJF-37crMWH5woJ8VGjd5TPP5uI/edit?gid=0#gid=0
+Link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_cefet-rj_br/Ea81Yem0v4tIjmup4tAtyjoBgoZnkzILDWuCTwqUVhoI8A?e=LwB1Yb
 
-![image](https://github.com/user-attachments/assets/2d9c9184-51ed-43b8-9a4d-f0aca4e89677)
-
+![image](https://github.com/user-attachments/assets/ebc0f361-18af-4d6d-954a-995e90713075)
 
 ## 2.1 Conquistas
 - Tarefas Criação de rotas, modelagem e criação de serviços parcialmente finalizadas
