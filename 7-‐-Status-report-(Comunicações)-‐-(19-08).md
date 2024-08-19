@@ -23,10 +23,10 @@ Link Planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_ce
 - Não há solicitação de mudança.
 # 2. Relatório de qualidade
 ## 2.1 Problemas identificados na reunião (18/08/24)
-- Token de favoritos
+- Token de favoritos não foi finalizado
 - Logout não está funcionando
-- CSS de "verificar pedido"
-- Editar conta gerando conflito
+- CSS de "verificar pedido" com problema, mensagem ficando em cima da imagem
+- Editar conta gerando conflito no favoritos, quando edita a conta da erro nos favoritos
 # 3. Relatório de comunicações
 Link Planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/18767985726_cefet-rj_br/EVXjuKRxFyZFvHornZ3fpXcBjRq4lY77WI8ABFwnB4lfpQ?e=cTsiSq
 
