@@ -23,6 +23,7 @@ Link Planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_ce
 - Não há solicitação de mudança.
 # 2. Relatório de qualidade
 ## 2.1 Problemas identificados na reunião (18/08/24)
+Link reunião: https://cefetrjbr.sharepoint.com/:v:/s/TrabPSW-GPTI-Grupo2/Ecp5TckqqeZPujcTR8O9w7sBEcmz9vpHhmtKhpOwjNi3rg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=q4c0nD
 - Token de favoritos não foi finalizado
 - Logout não está funcionando
 - CSS de "verificar pedido" com problema, mensagem ficando em cima da imagem
