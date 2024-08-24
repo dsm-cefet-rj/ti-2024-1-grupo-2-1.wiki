@@ -2,18 +2,17 @@
 
 Link Planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_cefet-rj_br/Ea81Yem0v4tIjmup4tAtyjoBgoZnkzILDWuCTwqUVhoI8A?e=LwB1Yb
 
-![image](https://github.com/user-attachments/assets/3d4bad84-e1a8-4f8a-8672-95b86f104b93)
+![image](https://github.com/user-attachments/assets/bc8f76e6-f4c3-494d-b23d-8123613e785c)
+
 
 ## 1.1. Custos
+![image](https://github.com/user-attachments/assets/866fd9ca-88f9-4014-ab24-5a7a6ca1f3cc)
 
-![Captura de tela 2024-08-18 160846](https://github.com/user-attachments/assets/cfd770fe-daea-452a-b3a5-7c7f37606951)
-### Índices
-![image](https://github.com/user-attachments/assets/b7112be5-9a0f-4bb1-b791-84ab0a9d7270)
 
 ## 1.2. Conquistas
 - Tudo que estava em atraso, foi concluído.
-- Status atual: "Em risco".
 ## 1.3. Problemas
+- Status atual do projeto: "Em risco"
 - Tokens
 - Logout
 - Editar conta
