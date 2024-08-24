@@ -2,18 +2,11 @@
 
 Link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_cefet-rj_br/Ea81Yem0v4tIjmup4tAtyjoBgoZnkzILDWuCTwqUVhoI8A?e=icJaZr
 
-![image](https://github.com/user-attachments/assets/331e2557-8f06-4eaa-bebe-ab15cdbe591e)
-
-
-
+![image](https://github.com/user-attachments/assets/4824d0a6-6054-4bbc-9ac8-ba6141fa564e)
 
 Link Planilha Custo: https://docs.google.com/spreadsheets/d/1gja4eNLLKgYn64CpYpxWzsAPpZauUPI9mXwhCtc_PGo/edit?gid=0#gid=0
 
-![Captura de tela 2024-08-12 215339](https://github.com/user-attachments/assets/55099011-7c40-4f21-9b71-504d645b1051)
-
-## Índices
-![image](https://github.com/user-attachments/assets/15b15021-0868-4d2a-9002-d782d3b9b9f4)
-
+![image](https://github.com/user-attachments/assets/a18dc30f-9a83-4111-b121-aeca4f421115)
 
 ## 1.1. Conquistas
 - Rotas de usuário, animal, favoritos e visita finalizadas. 
