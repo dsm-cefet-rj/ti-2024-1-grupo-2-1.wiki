@@ -12,13 +12,13 @@ Link Planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_ce
 
 ## 1.2. Conquistas
 - Tudo que estava em atraso, foi concluído.
-- Status atual: "Em Andamento".
+- Status atual: "Em risco".
 ## 1.3. Problemas
 - Tokens
 - Logout
 - Editar conta
 ## 1.4. Riscos
-- Não possui.
+- Com problemas nos tokens, logout e editar conta, o projeto encontra-se em risco por conta das tarefas não finalizadas corretamente.
 ## 1.5. Mudanças e solicitações de mudança
 - Não há solicitação de mudança.
 # 2. Relatório de qualidade
