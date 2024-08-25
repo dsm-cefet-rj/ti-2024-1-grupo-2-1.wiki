@@ -4,7 +4,7 @@
 ## 1.1 - Riscos 
 ### Riscos do projeto
 ![image](https://github.com/user-attachments/assets/f70c7ccd-97bf-46c2-a250-1fff1589cce5)
-- Em decorrência da greve dos professores no CEFET, o projeto sofreu mudanças no cronograma, que teve os prazos prolongados. Entretanto, a mudança no cronograma não afetou o orçamento do projeto, visto que as equipes não deram continuidade ao projeto durante a greve.
+- Risco 7: Em decorrência da greve dos professores no CEFET, o projeto sofreu mudanças no cronograma, que teve os prazos prolongados. Entretanto, a mudança no cronograma não afetou o orçamento do projeto, visto que as equipes não deram continuidade ao projeto durante a greve.
 
 ### Ações de mitigação e contingência implementadas
 - Ações
