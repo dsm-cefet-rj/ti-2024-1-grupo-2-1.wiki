@@ -1,8 +1,8 @@
 # 1. Status Report (Custos)
 
 Link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_cefet-rj_br/Ea81Yem0v4tIjmup4tAtyjoBgoZnkzILDWuCTwqUVhoI8A?e=icJaZr
+![image](https://github.com/user-attachments/assets/dbda0f03-3228-44f4-a7a2-fb0d3714edce)
 
-![image](https://github.com/user-attachments/assets/4824d0a6-6054-4bbc-9ac8-ba6141fa564e)
 
 Link Planilha Custo: https://docs.google.com/spreadsheets/d/1gja4eNLLKgYn64CpYpxWzsAPpZauUPI9mXwhCtc_PGo/edit?gid=0#gid=0
 
