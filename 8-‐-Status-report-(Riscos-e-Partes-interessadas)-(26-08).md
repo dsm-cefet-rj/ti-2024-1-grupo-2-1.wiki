@@ -14,8 +14,7 @@
 ## 1.2 - Mitigação e Contingência
 Link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/18767985726_cefet-rj_br/Edy616DHJCFOsXtlNOW2oFoBzB_4nzmvAmTQF338Unphwg?e=k3ld1c
 
-![image](https://github.com/user-attachments/assets/37aeca53-6483-423f-9211-7de0dd581d8a)
-
+![image](https://github.com/user-attachments/assets/71019d48-61ca-4f2a-8811-0dd84870ec84)
 
 ## 1.3- Partes interessadas
 ### Matriz de engajamento
