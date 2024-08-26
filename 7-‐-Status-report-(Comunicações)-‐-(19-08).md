@@ -2,7 +2,8 @@
 
 Link Planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_cefet-rj_br/Ea81Yem0v4tIjmup4tAtyjoBgoZnkzILDWuCTwqUVhoI8A?e=LwB1Yb
 
-![image](https://github.com/user-attachments/assets/bc8f76e6-f4c3-494d-b23d-8123613e785c)
+![image](https://github.com/user-attachments/assets/7b35c2ab-68a0-4397-b6a9-dff3bd02b757)
+
 
 
 ## 1.1. Custos
