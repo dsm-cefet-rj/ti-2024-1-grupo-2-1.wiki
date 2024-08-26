@@ -1,4 +1,5 @@
 # 1 - Status report
+![image](https://github.com/user-attachments/assets/ae66a867-e3a4-4dd1-9cda-42e97f5619a6)
 
 
 ## 1.1 - Riscos 
