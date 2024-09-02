@@ -1,5 +1,6 @@
 # 1. Status report com índices
-![image](https://github.com/user-attachments/assets/4e78ef5f-8899-4af1-9896-83b1d00cc532)
+![image](https://github.com/user-attachments/assets/106d0b7a-7fb0-453e-923e-02ebe34dbe29)
+
 
 ## Solicitações de Mudança
 - Não houveram solicitações de mudanças
