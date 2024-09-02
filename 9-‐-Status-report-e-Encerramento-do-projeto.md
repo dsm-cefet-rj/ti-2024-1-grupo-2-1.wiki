@@ -5,6 +5,9 @@
 - Não houveram solicitações de mudanças
 
 # 2. Comunicação
+- Foi realizada uma reunião via discord na data 02/09/2024 para conferência das tarefas e atualização do presente status report (marcar concluídas e em andamento).
+- Participantes: Luiz, Vinicius e Flavio.
+- Pela equipe de gerência, foram realizados testes locais para verificação do sistema, que funcionou corretamente conforme o escopo pré-estabelecido. 
 
 # 3. Encerramento
 ## Relatório de encerramento e lições aprendidas
