@@ -11,7 +11,8 @@
 #  2. Status Report Escopo
 Link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/16929072710_cefet-rj_br/Ea81Yem0v4tIjmup4tAtyjoBgoZnkzILDWuCTwqUVhoI8A?e=LwB1Yb
 
-![image](https://github.com/user-attachments/assets/ebc0f361-18af-4d6d-954a-995e90713075)
+![image](https://github.com/user-attachments/assets/89be5ebe-cee6-4c01-a4ed-4ca80d8ce4fc)
+
 
 ## 2.1 Conquistas
 - Tarefas Criação de rotas, modelagem e criação de serviços parcialmente finalizadas
