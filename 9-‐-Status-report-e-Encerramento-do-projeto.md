@@ -6,7 +6,15 @@
 
 # 2. Comunicação
 
-
 # 3. Encerramento
 ## Relatório de encerramento e lições aprendidas
 
+Link do Relatório: https://docs.google.com/document/d/1hD7JhHgzvrricKzdiFQe21RZyy8xCeOjNAjhbB5P32Y/edit?usp=sharing
+
+![Captura de tela 2024-09-02 155609](https://github.com/user-attachments/assets/ac1b1d3b-d4c0-4895-a15e-b45b80180410)
+![Captura de tela 2024-09-02 155615](https://github.com/user-attachments/assets/5e5f7119-e8d5-425e-ab38-faec91a1de0e)
+![Captura de tela 2024-09-02 155620](https://github.com/user-attachments/assets/c7675e08-405a-4e37-ab8f-b4b441969533)
+![Captura de tela 2024-09-02 155625](https://github.com/user-attachments/assets/28fd21c2-30a1-4410-87d9-d20bf20a999b)
+![Captura de tela 2024-09-02 155630](https://github.com/user-attachments/assets/2046fd1a-4fa0-4442-b0c5-23c5760fe6c7)
+![Captura de tela 2024-09-02 155636](https://github.com/user-attachments/assets/824f3f1c-fe61-4b85-8961-4d1920731cb3)
+![Captura de tela 2024-09-02 155646](https://github.com/user-attachments/assets/1f74ff99-e529-4a57-b6b7-14d3fb0c90de)
