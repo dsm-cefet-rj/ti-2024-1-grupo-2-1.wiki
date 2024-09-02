@@ -68,7 +68,7 @@ A criação de um sistema eficiente para promover animais disponíveis para ado�
 * Todas as funcionalidades principais da plataforma constatadas nos requisitos devem estar implementadas e em pleno funcionamento com os testes de desempenho e usabilidade feitos com sucesso.
 * As partes interessadas realizaram testes de aceitação e aprovaram a plataforma.
 * Equipe de desenvolvedores insuficiente por desistência.
-* Projeto não mais útil.
+
 
 ## Riscos gerais do projeto
 
