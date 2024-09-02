@@ -12,7 +12,8 @@
 # 3. Encerramento
 
 ## Critérios de encerramento segundo o termo de abertura:
-![image](https://github.com/user-attachments/assets/b618f63f-ae1f-48e3-927a-c296f0008d3e)
+![image](https://github.com/user-attachments/assets/454c7fdf-0d00-4fce-89e6-13bb92c2ff75)
+
 
 ## Relatório de encerramento e lições aprendidas
 
