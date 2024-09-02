@@ -16,4 +16,5 @@ Link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/18767985726
 
 ## 1.3- Partes interessadas
 ### Matriz de engajamento
-![image](https://github.com/user-attachments/assets/ae2002e2-5c38-4c67-9c64-aa9c7b058b1e)
+![image](https://github.com/user-attachments/assets/2f8f5f42-40b7-479b-8f94-967b8a1fcf1b)
+
