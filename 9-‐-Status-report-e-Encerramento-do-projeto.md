@@ -10,9 +10,10 @@
 - Pela equipe de gerência, foram realizados testes locais para verificação do sistema, que funcionou corretamente conforme o escopo pré-estabelecido. 
 
 # 3. Encerramento
+## Segundo o termo de abertura:
+![image](https://github.com/user-attachments/assets/3d1a2bc8-f211-45b6-ae18-a7ccaaa61ead)
 
-## Critérios de encerramento segundo o termo de abertura:
-![image](https://github.com/user-attachments/assets/454c7fdf-0d00-4fce-89e6-13bb92c2ff75)
+Na aprovação, como o cronograma foi alterado, a data de conclusão da plataforma é até o dia 10/09/2024
 
 
 ## Relatório de encerramento e lições aprendidas
