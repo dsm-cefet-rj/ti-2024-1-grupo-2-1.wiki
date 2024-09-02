@@ -10,6 +10,10 @@
 - Pela equipe de gerência, foram realizados testes locais para verificação do sistema, que funcionou corretamente conforme o escopo pré-estabelecido. 
 
 # 3. Encerramento
+
+## Critérios de encerramento segundo o termo de abertura:
+![image](https://github.com/user-attachments/assets/b618f63f-ae1f-48e3-927a-c296f0008d3e)
+
 ## Relatório de encerramento e lições aprendidas
 
 Link do Relatório: https://docs.google.com/document/d/1hD7JhHgzvrricKzdiFQe21RZyy8xCeOjNAjhbB5P32Y/edit?usp=sharing
